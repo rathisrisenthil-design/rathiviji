@@ -1,0 +1,130 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+html {
+  scroll-behavior: smooth;
+}
+
+#i7ejb {
+  background-image: url("https://cdn.grapesjs.com/workspaces/cmjayb8wp0bwaxbunyv63gvlw/assets/37de1ffd-4ecc-4ba8-8aab-a6b2e78b7286__chocolate-theme.avif");
+  background-position: 0px 0px;
+  background-size: 1230px 1230px;
+  background-repeat: repeat;
+  background-attachment: scroll;
+  background-origin: padding-box;
+}
+
+#ialpgj {
+  padding: 10px;
+  font-family: Comic Sans MS, cursive, sans-serif;
+  font-size: 25px;
+  color: rgba(70, 41, 41, 0.98);
+  position: relative;
+  left: 100px;
+}
+
+#i70k6k {
+  padding: 10px;
+  font-family: Courier New, Courier, monospace;
+  color: rgba(103, 44, 44, 1);
+  font-size: 90px;
+  position: relative;
+  left: 70px;
+}
+
+#iy94ko {
+  color: black;
+  position: relative;
+  left: 130px;
+  margin-top: 0px;
+  margin-right: 0px;
+  margin-bottom: 0px;
+  margin-left: 0px;
+  height: 128px;
+}
+
+#ikb6u2 {
+  padding: 10px;
+  position: relative;
+  left: 100px;
+  font-family: Comic Sans MS, cursive, sans-serif;
+  font-size: 20px;
+  color: rgba(142, 61, 61, 1);
+}
+
+#ijknch {
+  padding: 10px;
+  color: rgba(112, 21, 9, 1);
+  font-size: 20px;
+  position: relative;
+  left: 135px;
+}
+
+#inkrtr {
+  padding: 10px;
+  font-family: Comic Sans MS, cursive, sans-serif;
+  font-size: 25px;
+  color: rgba(53, 7, 5, 1);
+  position: relative;
+  left: 100px;
+}
+
+#ik5gge {
+  padding: 10px;
+  font-size: 20px;
+  font-family: Comic Sans MS, cursive, sans-serif;
+  color: rgba(108, 28, 28, 1);
+  position: relative;
+  left: 110px;
+}
+
+#io0evr {
+  color: black;
+  position: relative;
+  left: 135px;
+  height: 119px;
+  width: 119px;
+}
+
+#in633v {
+  padding: 10px;
+  font-size: 20px;
+  color: rgba(103, 19, 19, 1);
+  position: relative;
+  left: 140px;
+}
